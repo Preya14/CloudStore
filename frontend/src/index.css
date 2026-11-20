@@ -1,0 +1,13 @@
+/* Reset the screen so our UI can stretch to the edges */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Remove default browser input backgrounds so our dark mode works */
+input {
+  background: transparent;
+}
