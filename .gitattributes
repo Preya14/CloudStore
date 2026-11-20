@@ -1,18 +1,24 @@
 /mvnw text eol=lf
 *.cmd text eol=crlf
 
-# 1. Hide entire frontend from language stats
-frontend/** linguist-vendored=true
-frontend/** linguist-detectable=false
+# Exclude all frontend code and web assets from GitHub language stats
+*.js linguist-vendored
+*.jsx linguist-vendored
+*.ts linguist-vendored
+*.tsx linguist-vendored
+*.html linguist-vendored
+*.css linguist-vendored
+*.json linguist-vendored
+*.svg linguist-vendored
+*.md linguist-documentation
 
-# 2. Hide root node files from language stats
-node_modules/** linguist-vendored=true
-package-lock.json linguist-vendored=true
+# Mark frontend directory and build output as vendored
+frontend/* linguist-vendored
+frontend/** linguist-vendored
+frontend/**/* linguist-vendored
+src/main/resources/static/* linguist-vendored
+src/main/resources/static/** linguist-vendored
+src/main/resources/static/**/* linguist-vendored
 
-# 3. Hide built static assets
-src/main/resources/static/** linguist-vendored=true
-src/main/resources/static/** linguist-detectable=false
-
-# 4. Explicitly make Java the primary detected language
-*.java linguist-detectable=true
-src/main/java/** linguist-detectable=true
+# Ensure Java is detected and counted
+*.java linguist-detectable
