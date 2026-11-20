@@ -4,6 +4,9 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+*.zip
+frontend.zip
+
 ### STS ###
 .apt_generated
 .classpath
@@ -38,6 +41,7 @@ build/
 *.db-wal
 *.db-shm
 cloudstorage.db
+cloud-storage-data/
 uploads/
 storage/
 
