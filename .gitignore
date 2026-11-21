@@ -43,7 +43,7 @@ build/
 cloudstorage.db
 cloud-storage-data/
 uploads/
-storage/
+
 
 ### 📦 React & Node.js ###
 node_modules/
